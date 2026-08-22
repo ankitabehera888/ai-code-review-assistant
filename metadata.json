@@ -1,0 +1,6 @@
+{
+  "name": "AI-Powered Code Review Assistant",
+  "description": "Professional AI code review tool that analyzes bugs, security vulnerabilities, performance, code quality, and generates optimized code with structured insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
